@@ -43,12 +43,10 @@ def print_board(board: Board, use_unicode: bool = False) -> None:
         return " " * (left_w + 1) + left_corner + body + right_corner
 
     # ---- Encabezado de columnas (FUERA de la tabla) ----
-    # offset = etiqueta de fila + espacio + (posición del borde izquierdo) + 1 hasta centro de la 1a celda
     offset = left_w + 3
     col_labels = []
     for c in range(board.cols):
         col_labels.append(f"{c:^{inner}}")
-    # Entre etiquetas dejamos 1 espacio (coincide con el grosor del borde vertical)
     print(" " * offset + (" ".join(col_labels)))
 
     # ---- Tabla ----
